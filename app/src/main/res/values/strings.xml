@@ -1,0 +1,20 @@
+<resources>
+
+    <string name="app_name">Monitoring Sensor Accelerometer</string>
+
+    <string name="judul">Monitoring Sensor</string>
+    <string name="subjudul">Accelerometer Android</string>
+
+    <string name="nilai_x">X: %1$.2f</string>
+    <string name="nilai_y">Y: %1$.2f</string>
+    <string name="nilai_z">Z: %1$.2f</string>
+
+    <string name="status_awal">Status: Membaca Sensor…</string>
+    <string name="status_bergerak">Status: Perangkat Bergerak</string>
+    <string name="status_diam">Status: Perangkat Diam</string>
+
+    <string name="nilai_x_awal">X: 0.00</string>
+    <string name="nilai_y_awal">Y: 0.00</string>
+    <string name="nilai_z_awal">Z: 0.00</string>
+
+</resources>

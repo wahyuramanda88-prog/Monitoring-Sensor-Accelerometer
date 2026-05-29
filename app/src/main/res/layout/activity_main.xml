@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#EEF2FF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/judul"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#1E1B4B" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/subjudul"
+        android:textSize="18sp"
+        android:textColor="#4F46E5"
+        android:layout_marginBottom="32dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="#FFFFFF"
+        android:elevation="8dp">
+
+        <TextView
+            android:id="@+id/txtX"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/nilai_x_awal"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#DC2626"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/txtY"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/nilai_y_awal"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#16A34A"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/txtZ"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/nilai_z_awal"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2563EB"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/status_awal"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#374151"
+        android:layout_marginTop="24dp" />
+
+</LinearLayout>
